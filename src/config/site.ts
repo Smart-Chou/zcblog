@@ -92,7 +92,7 @@ export const imageService: ImageServiceConfig = {
     randomPath: "/api/random",
     picPath: "/api/pic",
     transform: {
-        enable: true,
+        enable: false,
         quality: 78,
     },
 };
