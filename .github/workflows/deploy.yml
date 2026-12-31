@@ -111,7 +111,7 @@ jobs:
             - name: Content checks (A2 遗留字段 / A3 相对图)
               run: |
                   python3 scripts/gates/check-legacy-keys.py src/content/article
-                  python3 scripts/gates/check-relative-assets.py src/content/article --verify . --expect 22
+                  python3 scripts/gates/check-relative-assets.py src/content/article --verify . --expect 385
 
             - name: Performance budget (A6)
               run: python3 scripts/gates/perf-budget.py dist

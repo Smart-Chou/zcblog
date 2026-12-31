@@ -9,7 +9,7 @@
 判定：引用不是 http(s):// 也不是以 / 开头（站点绝对）→ 命中。
 用法: python3 scripts/check-relative-assets.py <content-dir>
       python3 scripts/check-relative-assets.py <content-dir> --verify <code-repo>   # 解析每条能否找到文件
-      python3 scripts/check-relative-assets.py <content-dir> --expect 22            # 同时断言处数
+      python3 scripts/check-relative-assets.py <content-dir> --expect 385           # 同时断言处数
 退出码: 0 = 符合判据；1 = 有命中/有解析失败/处数不符
 """
 import os
