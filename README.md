@@ -154,6 +154,7 @@
 │   │   ├── remark-include.ts  # 文件引入
 │   │   ├── remark-inline-syntax.ts # 行内语法扩展
 │   │   ├── remark-tabs.ts     # 标签页组件
+│   │   ├── remark-wikilinks.ts # vault wikilink / 相对 .md 链接 → 站内 URL
 │   │   └── rehype-encrypted.ts # 内容加密（rehype 阶段，AES-256-GCM）
 │   ├── schemas/               # Zod 数据校验 Schema
 │   ├── scripts/               # 客户端 TypeScript/JavaScript

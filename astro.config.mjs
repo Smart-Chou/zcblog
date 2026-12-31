@@ -27,6 +27,7 @@ import { loadEnvFile } from "./scripts/lib/env.mjs";
 // 将 .env 载入 process.env（本地开发/构建供 remark-encrypted 等读取；CI 无 .env 时静默跳过）
 loadEnvFile();
 import { remarkEncrypted } from "./src/remark-plugin/remark-encrypted.ts";
+import { remarkWikilinks } from "./src/remark-plugin/remark-wikilinks.ts";
 import { rehypeEncrypted } from "./src/remark-plugin/rehype-encrypted.ts";
 import expressiveCode from "astro-expressive-code";
 import { pluginLineNumbers } from "@expressive-code/plugin-line-numbers";
@@ -216,6 +217,7 @@ export default defineConfig({
                 remarkImageGrid,
                 remarkGithubCard,
                 remarkTabs,
+                remarkWikilinks,
                 remarkEncrypted,
             ],
             rehypePlugins: [
